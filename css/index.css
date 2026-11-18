@@ -1,0 +1,420 @@
+/*General*/
+:root {
+    --primary: #9356DC;
+    --secondary: #FF79DA;
+    --tertiary: #99E2D0;
+
+    --background: #F6F6F6;
+    --dark: #353535;
+
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    color: #000;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+/*loading spinner*/
+
+.page-loader {
+    position: fixed;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    inset: 0;
+    z-index: 9999;
+    background-color: #fff;
+    animation: loader-hide 2.5s ease forwards;
+}
+
+.loader-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.loader-content span {
+    font-family: "Shrikhand", cursive;
+    font-size: 28px;
+}
+
+.loader-spinner {
+    width: 55px;
+    height: 55px;
+    border: 5px solid #f3eafa;
+    border-top-color: var(--primary);
+    border-right-color: var(--secondary);
+    border-radius: 50%;
+    animation: spinner-rotate 0.8s linear infinite;
+}
+
+@keyframes spinner-rotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes loader-hide {
+
+    0%,
+    80% {
+        opacity: 1;
+        visibility: visible;
+    }
+
+    100% {
+        opacity: 0;
+        visibility: hidden;
+    }
+}
+
+/*Header*/
+
+.brand-logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 60px;
+    background-color: #fff;
+    box-shadow: var(--shadow);
+    position: relative;
+    z-index: 1;
+}
+
+.logo {
+    width: 170px;
+    height: auto;
+}
+
+/*Location*/
+.location {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    gap: 12px;
+    background-color: #EAEAEA;
+    color: var(--dark);
+}
+
+.location p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+/*Introduction*/
+
+.explore-restaurants {
+    background-color: var(--background);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 38px 25px 50px;
+}
+
+.explore-restaurants h1 {
+    font-size: 23px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.explore-restaurants p {
+    color: #666;
+    font-size: 16px;
+    font-weight: 300;
+    line-height: 1.4;
+    margin-bottom: 25px;
+}
+
+.button {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px 25px;
+    border-radius: 30px;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 500;
+    background: linear-gradient(170deg,
+            var(--secondary),
+            var(--primary));
+    box-shadow: var(--shadow);
+    transition: filter 0.3s ease, box-shadow 0.3s ease;
+}
+
+.button:hover {
+    filter: brightness(1.1);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+/*How it works*/
+
+.how-it-works {
+    padding: 40px 18px 60px;
+    background-color: #fff;
+}
+
+.how-it-works h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.steps {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+    list-style: none;
+}
+
+.step {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    min-height: 68px;
+    margin-left: 10px;
+    padding: 20px 15px 20px 30px;
+    background-color: var(--background);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+}
+
+.step-number {
+    position: absolute;
+    left: -11px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background-color: var(--primary);
+    color: #fff;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.step i {
+    width: 18px;
+    color: #7E7E7E;
+    font-size: 16px;
+}
+
+.step h3 {
+    font-size: 15px;
+    font-weight: 700;
+}
+
+
+.step:last-child {
+    background-color: #F5EDFF;
+}
+
+.step:last-child i {
+    color: var(--primary);
+}
+
+/*Restaurants*/
+
+.restaurants-overview {
+    padding: 50px 18px 60px;
+    background-color: var(--background);
+}
+
+.restaurants-overview h2 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.restaurant-grid {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.restaurant-card {
+    position: relative;
+    width: 100%;
+    background-color: #fff;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: var(--shadow);
+}
+
+
+.restaurant-card>a {
+    display: block;
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: 160px;
+    object-fit: cover;
+}
+
+
+.restaurant-badge {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 6px 18px;
+    background-color: var(--tertiary);
+    color: #008766;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 2px;
+}
+
+.restaurant-info {
+    padding: 12px;
+}
+
+.restaurant-info h3 {
+    font-size: 16px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.restaurant-info p {
+    font-size: 14px;
+    font-weight: 300;
+    color: #555;
+}
+
+.favorite-checkbox {
+    position: absolute;
+    opacity: 0;
+    width: 1px;
+    height: 1px;
+}
+
+.favorite-button {
+    position: absolute;
+    display: grid;
+    place-items: center;
+    right: 20px;
+    bottom: 16px;
+    width: 30px;
+    height: 30px;
+    cursor: pointer;
+    font-size: 22px;
+}
+
+.favorite-button i {
+    grid-area: 1 / 1;
+    transition:
+        opacity 0.3s ease,
+        transform 0.3s ease;
+}
+
+.heart-filled {
+    color: var(--primary);
+    opacity: 0;
+    transform: scale(0.4);
+}
+
+.heart-outline {
+    color: var(--dark);
+    opacity: 1;
+    transform: scale(1);
+}
+
+.favorite-checkbox:checked+.favorite-button .heart-outline {
+    opacity: 0;
+    transform: scale(0.4);
+}
+
+.favorite-checkbox:checked+.favorite-button .heart-filled {
+    opacity: 1;
+    transform: scale(1);
+}
+
+.favorite-checkbox:focus-visible+.favorite-button {
+    outline: 2px solid var(--primary);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/*Footer*/
+footer {
+    background-color: var(--dark);
+    color: #fff;
+    padding: 25px;
+}
+
+.footer-section {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+}
+
+.footer-section>a img {
+    width: 110px;
+    height: auto;
+    filter: brightness(0) invert(1);
+}
+
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    list-style: none;
+}
+
+.footer-links a {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.footer-links i {
+    width: 18px;
+}
+
+.footer-links a:hover {
+    opacity: 0.8;
+}
+
+.footer-links a:focus-visible {
+    outline: 2px solid var(--tertiary);
+    outline-offset: 4px;
+}

@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ohmyfood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Shrikhand&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+        integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./css/index.css">
+    <link rel="stylesheet" href="./css/restaurants.css">
+</head>
+<div class="page-loader" aria-hidden="true">
+    <div class="loader-content">
+        <div class="loader-spinner"></div>
+        <span>ohmyfood</span>
+    </div>
+</div>
+
+<body>
+    <header>
+        <div class="brand-logo">
+            <a href="./index.html"><img src="./images/ohmyfood.png" alt="ohmyfood" class="logo"></a>
+        </div>
+    </header>
+    <main>
+        <div class="location">
+            <i class="fa-solid fa-location-dot" aria-hidden="true"></i>
+            <p>Paris, Belleville</p>
+        </div>
+        <section class="explore-restaurants">
+            <h1>Book the menu you like</h1>
+            <p>Discover top-of-the-art restaurants we picked for you.</p>
+            <a href="#restaurants" class="button">Explore our restaurants</a>
+        </section>
+        <section class="how-it-works">
+            <h2>How it works</h2>
+            <ol class="steps">
+                <li class="step">
+                    <span class="step-number">1</span>
+                    <i class="fa-solid fa-mobile-screen-button" aria-hidden="true"></i>
+                    <h3>Choose a restaurant</h3>
+                </li>
+                <li class="step">
+                    <span class="step-number">2</span>
+                    <i class="fa-solid fa-list" aria-hidden="true"></i>
+                    <h3>Create your menu</h3>
+                </li>
+                <li class="step">
+                    <span class="step-number">3</span>
+                    <i class="fa-solid fa-store" aria-hidden="true"></i>
+                    <h3>Go enjoy it at the restaurant</h3>
+                </li>
+            </ol>
+        </section>
+        <section class="restaurants-overview" id="restaurants">
+            <h2>Restaurants</h2>
+            <div class="restaurant-grid">
+
+                <article class="restaurant-card">
+                    <a href="./restaurants/jay_wennington.html">
+                        <img src="./images/jay_wennington.jpg" alt="A beautifully presented dish at The Full Palette"
+                            loading="lazy">
+                        <div class="restaurant-info">
+                            <h3>The Full Palette</h3>
+                            <p>New York</p>
+                        </div>
+                    </a>
+                    <span class="restaurant-badge">New</span>
+                    <input type="checkbox" id="favorite-full-palette" class="favorite-checkbox">
+                    <label for="favorite-full-palette" class="favorite-button">
+                        <i class="fa-regular fa-heart heart-outline" aria-hidden="true"></i>
+                        <i class="fa-solid fa-heart heart-filled" aria-hidden="true"></i>
+                        <span class="visually-hidden">
+                            Add the full palette to favorites
+                        </span>
+                    </label>
+                </article>
+
+                <article class="restaurant-card">
+                    <a href="./restaurants/stil.html">
+                        <img src="./images/stil.jpg" alt="A selection of dishes at The Enchanted Plate" loading="lazy">
+                        <div class="restaurant-info">
+                            <h3>The Enchanted Plate</h3>
+                            <p>New York</p>
+                        </div>
+                    </a>
+                    <span class="restaurant-badge">New</span>
+                    <input type="checkbox" id="favorite-enchanted-plate" class="favorite-checkbox">
+                    <label for="favorite-enchanted-plate" class="favorite-button">
+                        <i class="fa-regular fa-heart heart-outline" aria-hidden="true"></i>
+                        <i class="fa-solid fa-heart heart-filled" aria-hidden="true"></i>
+                        <span class="visually-hidden">
+                            Add the enchanted plate to favorites
+                        </span>
+                    </label>
+                </article>
+
+                <article class="restaurant-card">
+                    <a href="./restaurants/toa_heftiba.html">
+                        <img src="./images/toa_heftiba.jpg" alt="A plated dish at Bastille restaurant">
+                        <div class="restaurant-info">
+                            <h3>Bastille</h3>
+                            <p>New York</p>
+                        </div>
+                    </a>
+                    <input type="checkbox" id="plated-dish-at-bastille" class="favorite-checkbox">
+                    <label for="plated-dish-at-bastille" class="favorite-button">
+                        <i class="fa-regular fa-heart heart-outline" aria-hidden="true"></i>
+                        <i class="fa-solid fa-heart heart-filled" aria-hidden="true"></i>
+                        <span class="visually-hidden">
+                            Add the plated dish at Bastille restaurant to favorites
+                        </span>
+                    </label>
+                </article>
+
+                <article class="restaurant-card">
+                    <a href="./restaurants/louis_hansel.html">
+                        <img src="./images/louis_hansel.jpg" alt="A plated fish dish at Le Gourmand">
+                        <div class="restaurant-info">
+                            <h3>Le Gourmand</h3>
+                            <p>New York</p>
+                        </div>
+                    </a>
+                    <input type="checkbox" id="plated-fish-dish-at-le-gourmand" class="favorite-checkbox">
+                    <label for="plated-fish-dish-at-le-gourmand" class="favorite-button">
+                        <i class="fa-regular fa-heart heart-outline" aria-hidden="true"></i>
+                        <i class="fa-solid fa-heart heart-filled" aria-hidden="true"></i>
+                        <span class="visually-hidden">
+                            Add the plated fish dish at Le Gourmand restaurant to favorites
+                        </span>
+                    </label>
+                </article>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-section">
+            <a href="./index.html">
+                <img src="./images/ohmyfood@2x.svg" alt="Ohmyfood">
+            </a>
+            <ul class="footer-links">
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+                        Suggest a restaurant
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-handshake-angle" aria-hidden="true"></i>
+                        Become a partner
+                    </a>
+                </li>
+                <li><a href="#">Legal</a></li>
+                <li><a href="mailto:contact@example.com">Contact</a></li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>
