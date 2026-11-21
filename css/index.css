@@ -418,3 +418,24 @@ footer {
     outline: 2px solid var(--tertiary);
     outline-offset: 4px;
 }
+
+@media screen and (min-width: 1024px) {
+    body {
+        width: 100%;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 25px;
+    }
+
+    .restaurant-menu {
+        max-width: 1440px;
+        margin: -40px auto 0;
+        padding: 45px 40px 70px;
+    }
+
+    .menu-sections {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 30px;
+    }
+}

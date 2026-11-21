@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the menu of The Full Palette restaurant with Ohmyfood.">
+    <title>The Full Palette - Ohmyfood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Shrikhand&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+        integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/restaurants.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="brand-logo">
+            <a href="../index.html" class="arrow-back" aria-label="Back to homepage">
+                <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            </a>
+            <a href="../index.html" class="brand-home">
+                <img src="../images/ohmyfood.png" alt="Ohmyfood" class="logo">
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="restaurant-banner">
+            <img src="../images/jay_wennington.jpg" alt="A beautifully presented dish at The Full Palette">
+        </div>
+        <section class="restaurant-menu" aria-labelledby="restaurant-title">
+            <header class="menu-header">
+                <h1 id="restaurant-title">The Full Palette</h1>
+                <input type="checkbox" id="favorite-full-palette" class="menu-favorite-checkbox">
+                <label for="favorite-full-palette" class="menu-favorite-button">
+                    <i class="fa-regular fa-heart heart-outline" aria-hidden="true"></i>
+                    <i class="fa-solid fa-heart heart-filled" aria-hidden="true"></i>
+                    <span class="visually-hidden">
+                        Add The Full Palette to favorites
+                    </span>
+                </label>
+            </header>
+            <div class="menu-sections">
+                <section class="menu-category menu-category--starters">
+                    <h2>ENTRÉES</h2>
+                    <ul class="dish-list">
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-escargot" class="dish-checkbox">
+                            <label for="dish-escargot" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Escargot
+                                    </span>
+                                    <span class="dish-description">
+                                        With southern French spices
+                                    </span>
+                                </span>
+                                <span class="dish-price">25€</span>
+                                <span class="dish-check" aria-hidden="true">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-duck-foie-gras" class="dish-checkbox">
+                            <label for="dish-duck-foie-gras" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Duck Foie Gras
+                                    </span>
+                                    <span class="dish-description">
+                                        With black truffle shavings
+                                    </span>
+                                </span>
+                                <span class="dish-price">35€</span>
+                                <span class="dish-check" aria-hidden="true">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-fried-egg" class="dish-checkbox">
+                            <label for="dish-fried-egg" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Fried egg
+                                    </span>
+                                    <span class="dish-description">
+                                        Seasoned with truffle cream and...
+                                    </span>
+                                </span>
+                                <span class="dish-price">20€</span>
+                                <span class="dish-check" aria-hidden="true">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                    </ul>
+                </section>
+                <section class="menu-category menu-category-mains">
+                    <h2>MAIN DISH</h2>
+                    <ul class="dish-list">
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-herb-encrusted-steak" class="dish-checkbox">
+                            <label for="dish-herb-encrusted-steak" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Herb-Encrusted Steak
+                                    </span>
+                                    <span class="dish-description">
+                                        With delicately sliced and seasoned vegetables
+                                    </span>
+                                </span>
+                                <span class="dish-price">40€</span>
+                                <span class="dish-check" aria-hidden="true">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-ox-tail" class="dish-checkbox">
+                            <label for="dish-ox-tail" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Ox Tail Shepard’s Pie
+                                    </span>
+                                    <span class="dish-description">
+                                        With black truffle and pureed parsnips
+                                    </span>
+                                </span>
+                                <span class="dish-price">35€</span>
+                                <span class="dish-check" aria-hidden="true">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-filet-of-sole" class="dish-checkbox">
+                            <label for="dish-filet-of-sole" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Filet of Sole
+                                    </span>
+                                    <span class="dish-description">
+                                        With citrus dressing
+                                    </span>
+                                </span>
+                                <span class="dish-price">44€</span>
+                                <span class="dish-check" aria-hidden="true">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                    </ul>
+                </section>
+                <section class="menu-category menu-category-desserts">
+                    <h2>DESSERTS</h2>
+                    <ul class="dish-list">
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-paris-brest" class="dish-checkbox">
+                            <label for="dish-paris-brest" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Paris-Brest
+                                    </span>
+                                    <span class="dish-description">
+                                        Revisited
+                                    </span>
+                                </span>
+                                <span class="dish-price">18€</span>
+                                <span class="dish-check" aria-hidden="true">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-chocolate-macaroons" class="dish-checkbox">
+                            <label for="dish-chocolate-macaroons" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Chocolate Macaroons
+                                    </span>
+                                    <span class="dish-description">
+                                        With vanilla ice cream
+                                    </span>
+                                </span>
+                                <span class="dish-price">22€</span>
+                                <span class="dish-check" aria-hidden="true">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-chocolate-mousse" class="dish-checkbox">
+                            <label for="dish-chocolate-mousse" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Chocolate Mousse
+                                    </span>
+                                    <span class="dish-description">
+                                        With spices and black truffle
+                                    </span>
+                                </span>
+                                <span class="dish-price">23€</span>
+                                <span class="dish-check" aria-hidden="true">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+            <div class="order-container">
+                <button type="button" class="order-button">
+                    Order
+                </button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-section">
+            <a href="../index.html">
+                <img src="../images/ohmyfood@2x.svg" alt="Ohmyfood">
+            </a>
+            <ul class="footer-links">
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-utensils" aria-hidden="true"></i>
+                        Suggest a restaurant
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-handshake-angle" aria-hidden="true"></i>
+                        Become a partner
+                    </a>
+                </li>
+                <li>
+                    <a href="#">Legal</a>
+                </li>
+                <li>
+                    <a href="mailto:contact@example.com">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>
