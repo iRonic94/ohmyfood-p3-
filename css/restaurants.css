@@ -42,51 +42,6 @@
     font-weight: 400;
 }
 
-.menu-favorite-checkbox {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    opacity: 0;
-}
-
-.menu-favorite-button {
-    display: grid;
-    place-items: center;
-    width: 32px;
-    height: 32px;
-    cursor: pointer;
-}
-
-.menu-favorite-button i {
-    grid-area: 1 / 1;
-    font-size: 23px;
-    transition:
-        opacity 0.3s ease,
-        transform 0.3s ease;
-}
-
-.menu-favorite-button .heart-outline {
-    color: var(--dark);
-    opacity: 1;
-    transform: scale(1);
-}
-
-.menu-favorite-button .heart-filled {
-    color: var(--primary);
-    opacity: 0;
-    transform: scale(0.5);
-}
-
-.menu-favorite-checkbox:checked+.menu-favorite-button .heart-outline {
-    opacity: 0;
-    transform: scale(0.5);
-}
-
-.menu-favorite-checkbox:checked+.menu-favorite-button .heart-filled {
-    opacity: 1;
-    transform: scale(1);
-}
-
 .menu-favorite-checkbox:focus-visible+.menu-favorite-button {
     outline: 2px solid var(--primary);
     outline-offset: 4px;
@@ -128,7 +83,6 @@
     opacity: 0;
     animation: dish-appearance 0.55s ease both;
 }
-
 
 .dish-card {
     display: flex;
@@ -198,7 +152,10 @@
     border-radius: 50%;
     background-color: #fff;
     color: var(--tertiary);
-    font-size: 12px;
+    font-size: 15px;
+    transform: rotate(-180deg) scale(0.5);
+    opacity: 0;
+    transition: transform 0.6s ease, opacity 0.3s ease-out;
 }
 
 .dish-checkbox {
@@ -215,6 +172,11 @@
 .dish-checkbox:focus-visible+.dish-card {
     outline: 2px solid var(--primary);
     outline-offset: 3px;
+}
+
+.dish-checkbox:checked+.dish-card .dish-check i {
+    transform: rotate(0deg) scale(1);
+    opacity: 1;
 }
 
 @keyframes dish-appearance {
@@ -304,11 +266,4 @@
 .order-button:hover {
     filter: brightness(1.1);
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
-}
-
-
-@media screen and (min-width: 1024px) {
-    .dish-card:hover .dish-check {
-        width: 60px;
-    }
 }

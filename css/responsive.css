@@ -1,0 +1,33 @@
+@media screen and (min-width: 1024px) {
+    body {
+        width: 100%;
+        max-width: 1440px;
+        margin: 0 auto;
+        padding: 0 25px;
+    }
+
+    .favorite-button:hover .heart-outline,
+    .menu-favorite-button:hover .heart-outline {
+        opacity: 1;
+    }
+
+    .favorite-button:hover .heart-filled,
+    .menu-favorite-button:hover .heart-filled {
+        clip-path: inset(0 0 0 0);
+    }
+
+    .restaurant-menu {
+        max-width: 1440px;
+        margin: -40px auto 0;
+        padding: 45px 40px 70px;
+    }
+
+    .dish-card:hover .dish-check {
+        width: 60px;
+    }
+
+    .dish-card:hover .dish-check i {
+        transform: rotate(0deg) scale(1);
+        opacity: 1;
+    }
+}

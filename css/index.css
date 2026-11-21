@@ -304,7 +304,8 @@ img {
     color: #555;
 }
 
-.favorite-checkbox {
+.favorite-checkbox,
+.menu-favorite-checkbox {
     position: absolute;
     opacity: 0;
     width: 1px;
@@ -313,46 +314,54 @@ img {
 
 .favorite-button {
     position: absolute;
-    display: grid;
-    place-items: center;
     right: 20px;
     bottom: 16px;
-    width: 30px;
-    height: 30px;
+}
+
+.favorite-button,
+.menu-favorite-button {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
     cursor: pointer;
     font-size: 22px;
 }
 
-.favorite-button i {
+.favorite-button i,
+.menu-favorite-button i {
     grid-area: 1 / 1;
     transition:
-        opacity 0.3s ease,
-        transform 0.3s ease;
+        clip-path 0.7s ease,
+        opacity 0.3s ease;
 }
 
 .heart-filled {
     color: var(--primary);
-    opacity: 0;
-    transform: scale(0.4);
+    opacity: 1;
+    clip-path: inset(100% 0 0 0);
+    transition: clip-path 0.7s ease;
+    z-index: 1;
 }
 
 .heart-outline {
+    opacity: 1;
     color: var(--dark);
+    z-index: 2;
+}
+
+.favorite-checkbox:checked+.favorite-button .heart-outline,
+.menu-favorite-checkbox:checked+.menu-favorite-button .heart-outline {
     opacity: 1;
-    transform: scale(1);
 }
 
-.favorite-checkbox:checked+.favorite-button .heart-outline {
-    opacity: 0;
-    transform: scale(0.4);
+.favorite-checkbox:checked+.favorite-button .heart-filled,
+.menu-favorite-checkbox:checked+.menu-favorite-button .heart-filled {
+    clip-path: inset(0 0 0 0);
 }
 
-.favorite-checkbox:checked+.favorite-button .heart-filled {
-    opacity: 1;
-    transform: scale(1);
-}
-
-.favorite-checkbox:focus-visible+.favorite-button {
+.favorite-checkbox:focus-visible+.favorite-button,
+.menu-favorite-checkbox:focus-visible+.menu-favorite-button {
     outline: 2px solid var(--primary);
     outline-offset: 4px;
     border-radius: 4px;
@@ -417,25 +426,4 @@ footer {
 .footer-links a:focus-visible {
     outline: 2px solid var(--tertiary);
     outline-offset: 4px;
-}
-
-@media screen and (min-width: 1024px) {
-    body {
-        width: 100%;
-        max-width: 1440px;
-        margin: 0 auto;
-        padding: 0 25px;
-    }
-
-    .restaurant-menu {
-        max-width: 1440px;
-        margin: -40px auto 0;
-        padding: 45px 40px 70px;
-    }
-
-    .menu-sections {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        gap: 30px;
-    }
 }
