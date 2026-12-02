@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Discover the menu of Bastille restaurant with Ohmyfood.">
+    <title>Bastille - Ohmyfood</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&family=Shrikhand&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
+        integrity="sha512-MV7K8+y+gLIBoVD59lQIYicR65iaqukzvf/nwasF0nqhPay5w/9lJmVM2hMDcnK1OnMGCdVK+iQrJ7lzPJQd1w=="
+        crossorigin="anonymous" referrerpolicy="no-referrer">
+    <link rel="stylesheet" href="../css/index.css">
+    <link rel="stylesheet" href="../css/restaurants.css">
+    <link rel="stylesheet" href="../css/responsive.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="brand-logo">
+            <a href="../index.html" class="arrow-back" aria-label="Back to homepage">
+                <i class="fa-solid fa-arrow-left"></i>
+            </a>
+            <a href="../index.html" class="brand-home">
+                <img src="../images/ohmyfood.png" alt="Ohmyfood" class="logo">
+            </a>
+        </div>
+    </header>
+    <main>
+        <div class="restaurant-banner">
+            <img src="../images/toa_heftiba.jpg" alt="A beautifully presented dish at Bastille">
+        </div>
+        <section class="restaurant-menu" aria-labelledby="restaurant-title">
+            <header class="menu-header">
+                <h1 id="restaurant-title">Bastille</h1>
+                <input type="checkbox" id="favorite-bastille" class="menu-favorite-checkbox">
+                <label for="favorite-bastille" class="menu-favorite-button">
+                    <i class="fa-regular fa-heart heart-outline"></i>
+                    <i class="fa-solid fa-heart heart-filled"></i>
+                    <span class="visually-hidden">
+                        Add Bastille to favorites
+                    </span>
+                </label>
+            </header>
+            <div class="menu-sections">
+                <section class="menu-category menu-category--starters">
+                    <h2>ENTRÉES</h2>
+                    <ul class="dish-list">
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-citrus-squid-carpaccio" class="dish-checkbox">
+                            <label for="dish-citrus-squid-carpaccio" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Citrus Squid Carpaccio
+                                    </span>
+                                    <span class="dish-description">
+                                        With orange zest
+                                    </span>
+                                </span>
+                                <span class="dish-price">25€</span>
+                                <span class="dish-check">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-grandmothers-vegetable-soup" class="dish-checkbox">
+                            <label for="dish-grandmothers-vegetable-soup" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Grandmother's Vegetable Soup
+                                    </span>
+                                    <span class="dish-description">
+                                        Carrots, parsnips, Jerusalem artichoke
+                                    </span>
+                                </span>
+                                <span class="dish-price">35€</span>
+                                <span class="dish-check">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-onion-soup" class="dish-checkbox">
+                            <label for="dish-onion-soup" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Onion Soup
+                                    </span>
+                                    <span class="dish-description">
+                                        Revisited
+                                    </span>
+                                </span>
+                                <span class="dish-price">20€</span>
+                                <span class="dish-check">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                    </ul>
+                </section>
+                <section class="menu-category menu-category-mains">
+                    <h2>MAIN DISH</h2>
+                    <ul class="dish-list">
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-scallops" class="dish-checkbox">
+                            <label for="dish-scallops" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Scallops
+                                    </span>
+                                    <span class="dish-description">
+                                        With mashed parsnip
+                                    </span>
+                                </span>
+                                <span class="dish-price">40€</span>
+                                <span class="dish-check">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-magret-de-canard" class="dish-checkbox">
+                            <label for="dish-magret-de-canard" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Magret de canard
+                                    </span>
+                                    <span class="dish-description">
+                                        With mashed potatoe4s
+                                    </span>
+                                </span>
+                                <span class="dish-price">35€</span>
+                                <span class="dish-check">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-Game-hen" class="dish-checkbox">
+                            <label for="dish-Game-hen" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Game Hen
+                                    </span>
+                                    <span class="dish-description">
+                                        With vegetables gnocchis
+                                    </span>
+                                </span>
+                                <span class="dish-price">44€</span>
+                                <span class="dish-check">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                    </ul>
+                </section>
+                <section class="menu-category menu-category-desserts">
+                    <h2>DESSERTS</h2>
+                    <ul class="dish-list">
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-floral-ice-cream" class="dish-checkbox">
+                            <label for="dish-floral-ice-cream" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Floral Ice Cream
+                                    </span>
+                                    <span class="dish-description">
+                                        With hazelnut butter
+                                    </span>
+                                </span>
+                                <span class="dish-price">18€</span>
+                                <span class="dish-check">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-chocolate-lava-cake" class="dish-checkbox">
+                            <label for="dish-chocolate-lava-cake" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Chocolate Lava Cake
+                                    </span>
+                                    <span class="dish-description">
+                                        Revisited
+                                    </span>
+                                </span>
+                                <span class="dish-price">22€</span>
+                                <span class="dish-check">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                        <li class="dish-item">
+                            <input type="checkbox" id="dish-napolean" class="dish-checkbox">
+                            <label for="dish-napolean" class="dish-card">
+                                <span class="dish-info">
+                                    <span class="dish-title">
+                                        Napolean
+                                    </span>
+                                    <span class="dish-description">
+                                        With blueberries and marzipan
+                                    </span>
+                                </span>
+                                <span class="dish-price">23€</span>
+                                <span class="dish-check">
+                                    <i class="fa-solid fa-check"></i>
+                                </span>
+                            </label>
+                        </li>
+                    </ul>
+                </section>
+            </div>
+            <div class="order-container">
+                <button type="button" class="order-button">
+                    Order
+                </button>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-section">
+            <a href="../index.html">
+                <img src="../images/ohmyfood@2x.svg" alt="Ohmyfood">
+            </a>
+            <ul class="footer-links">
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-utensils"></i>
+                        Suggest a restaurant
+                    </a>
+                </li>
+                <li>
+                    <a href="#">
+                        <i class="fa-solid fa-handshake-angle"></i>
+                        Become a partner
+                    </a>
+                </li>
+                <li>
+                    <a href="#">Legal</a>
+                </li>
+                <li>
+                    <a href="mailto:contact@example.com">Contact</a>
+                </li>
+            </ul>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -16,18 +16,46 @@
         clip-path: inset(0 0 0 0);
     }
 
+    .dish-card:hover .dish-check {
+        width: 60px;
+    }
+
+    /*how it works section*/
+    .how-it-works {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .steps {
+        flex-direction: row;
+        flex: 1 1;
+    }
+
+    .step {
+        width: 100%;
+    }
+
+    .dish-card:hover .dish-check i {
+        transform: rotate(0deg) scale(1);
+        opacity: 1;
+    }
+
+    /*restaurants overview*/
     .restaurant-menu {
         max-width: 1440px;
         margin: -40px auto 0;
         padding: 45px 40px 70px;
     }
 
-    .dish-card:hover .dish-check {
-        width: 60px;
+    .restaurants-overview {
+        display: flex;
+        flex-direction: column;
     }
 
-    .dish-card:hover .dish-check i {
-        transform: rotate(0deg) scale(1);
-        opacity: 1;
+    .restaurant-grid {
+        display: flex;
+        flex-direction: row;
+        flex: 1 1 0;
+        gap: 20px;
     }
 }
